@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.2 — 2026-12-28
+
+### Changed
+
+- Requires `OpenFeature` 2.14.2 or later. NuGet resolves a dependency to the lowest version that satisfies it, so installing only the provider got you 2.14.1. The [2.14.2 release](https://github.com/open-feature/dotnet-sdk/releases/tag/v2.14.2) fixes the evaluation context merge order, provider ready events that weren't published when OpenFeature is set up through dependency injection, and events lost when handlers change while one is being delivered.
+
 ## 0.6.1 — 2026-11-24
 
 ### Security
